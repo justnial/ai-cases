@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-решения — кейсы</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#e0e0e0;font-family:'Inter',sans-serif;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(135deg,#0a0a1a,#1a0a2e);padding:60px 0;border-bottom:1px solid #1a1a2e}
+header h1{font-size:48px;font-weight:800;background:linear-gradient(135deg,#7c3aed,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}
+header p{color:#888;font-size:18px;max-width:600px}
+.contact-bar{background:#111128;padding:16px 0;border-bottom:1px solid #1a1a2e;text-align:center}
+.contact-bar a{color:#7c3aed;text-decoration:none;font-weight:600;margin:0 20px}
+.contact-bar a:hover{color:#a855f7}
+.section{padding:60px 0}
+.section h2{font-size:32px;font-weight:700;margin-bottom:40px;position:relative}
+.section h2:after{content:'';display:block;width:60px;height:3px;background:linear-gradient(90deg,#7c3aed,#3b82f6);margin-top:8px}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.case-card{background:#111128;border:1px solid #1a1a2e;border-radius:16px;padding:28px;transition:all .3s}
+.case-card:hover{border-color:#7c3aed;transform:translateY(-2px)}
+.case-card .tag{display:inline-block;background:rgba(124,58,237,.15);color:#a855f7;font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+.case-card h3{font-size:20px;font-weight:700;margin-bottom:8px;color:#fff}
+.case-card .company{color:#7c3aed;font-size:14px;margin-bottom:12px}
+.case-card p{color:#999;font-size:14px;margin-bottom:16px}
+.case-card .result{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.case-card .result span{background:#0a0a1a;padding:8px 12px;border-radius:8px;font-size:13px;text-align:center}
+.case-card .result .num{color:#7c3aed;font-weight:700;display:block;font-size:18px}
+.case-card .result .label{color:#666;font-size:12px}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.service-card{background:#111128;border:1px solid #1a1a2e;border-radius:12px;padding:24px;text-align:center}
+.service-card .icon{font-size:36px;margin-bottom:12px}
+.service-card h4{color:#fff;font-weight:600;margin-bottom:8px}
+.service-card p{color:#888;font-size:14px;margin-bottom:12px}
+.service-card .price{color:#7c3aed;font-weight:700;font-size:16px}
+.cta-section{background:linear-gradient(135deg,#1a0a2e,#0a0a1a);text-align:center;padding:80px 0;border-top:1px solid #1a1a2e}
+.cta-section h2{font-size:36px;font-weight:800;margin-bottom:16px}
+.cta-section p{color:#888;margin-bottom:32px;max-width:500px;margin-left:auto;margin-right:auto}
+.btn{display:inline-block;background:linear-gradient(135deg,#7c3aed,#3b82f6);color:#fff;padding:14px 40px;border-radius:30px;text-decoration:none;font-weight:600;font-size:16px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(124,58,237,.4)}
+footer{background:#0a0a1a;padding:30px 0;text-align:center;color:#555;font-size:14px;border-top:1px solid #1a1a2e}
+@media(max-width:600px){header h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<h1>AI-решения для бизнеса</h1>
+<p>Разработка чат-ботов, AI-ассистентов, сайтов и автоматизация бизнес-процессов под ключ</p>
+</div>
+</header>
+
+<div class="contact-bar">
+<div class="container">
+<a href="https://t.me/nialtg">📱 Telegram</a>
+<a href="https://profi.ru">📋 Профи.ру</a>
+<a href="https://yandex.pro">⚡ Яндекс.Про</a>
+</div>
+</div>
+
+<div class="section" id="cases">
+<div class="container">
+<h2>Кейсы</h2>
+<div class="case-grid">
+
+<div class="case-card">
+<span class="tag">Чат-бот</span>
+<h3>AI-ассистент для риелтора</h3>
+<p class="company">Частный риелтор, Казань</p>
+<p>Разработан Telegram-бот на AI для ответов на вопросы клиентов по объектам недвижимости, сбора заявок и записи на просмотры.</p>
+<div class="result">
+<span><span class="num">-40ч</span><span class="label">экономии/мес</span></span>
+<span><span class="num">24/7</span><span class="label">работа без выходных</span></span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Автоматизация</span>
+<h3>Обработка входящих заявок</h3>
+<p class="company">Агентство недвижимости</p>
+<p>AI-система сортирует и распределяет заявки по риелторам, отвечает на частые вопросы, записывает на просмотры.</p>
+<div class="result">
+<span><span class="num">90%</span><span class="label">заявок обработано AI</span></span>
+<span><span class="num">5×</span><span class="label">скорость ответа</span></span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Сайт</span>
+<h3>Лендинг + AI-консультант</h3>
+<p class="company">Услуги, Казань</p>
+<p>Разработан сайт-визитка с встроенным AI-ассистентом, который отвечает на вопросы посетителей и собирает заявки.</p>
+<div class="result">
+<span><span class="num">+35%</span><span class="label">конверсия</span></span>
+<span><span class="num">1д</span><span class="label">на разработку</span></span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">AI-агент</span>
+<h3>Генерация контента</h3>
+<p class="company">Рекламное агентство</p>
+<p>Автоматизирована генерация постов, описаний товаров и рекламных текстов через AI под ключ.</p>
+<div class="result">
+<span><span class="num">100+</span><span class="label">постов/мес</span></span>
+<span><span class="num">-80%</span><span class="label">время на контент</span></span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Чат-бот</span>
+<h3>Бот записи для салона красоты</h3>
+<p class="company">Салон красоты</p>
+<p>Telegram-бот с записью, расписанием мастеров, напоминаниями и отменой записи. Клиенты записываются без звонков.</p>
+<div class="result">
+<span><span class="num">-20</span><span class="label">звонков/день</span></span>
+<span><span class="num">-50%</span><span class="label">неявок (напоминания)</span></span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Данные</span>
+<h3>Парсинг и анализ конкурентов</h3>
+<p class="company">Интернет-магазин</p>
+<p>Сбор и анализ цен конкурентов, автоматический отчёт с рекомендациями по ценообразованию.</p>
+<div class="result">
+<span><span class="num">500+</span><span class="label">позиций/день</span></span>
+<span><span class="num">-10ч</span><span class="label">ручного труда/нед</span></span>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="section" id="services" style="background:#0a0a1a">
+<div class="container">
+<h2>Услуги</h2>
+<div class="services">
+
+<div class="service-card">
+<div class="icon">🤖</div>
+<h4>Чат-боты</h4>
+<p>Telegram, WhatsApp, сайт</p>
+<div class="price">от 10 000 ₽</div>
+</div>
+
+<div class="service-card">
+<div class="icon">🌐</div>
+<h4>Сайты</h4>
+<p>Лендинги, магазины, каталоги</p>
+<div class="price">от 15 000 ₽</div>
+</div>
+
+<div class="service-card">
+<div class="icon">⚡</div>
+<h4>AI-автоматизация</h4>
+<p>CRM, заявки, обзвон</p>
+<div class="price">от 15 000 ₽</div>
+</div>
+
+<div class="service-card">
+<div class="icon">✍️</div>
+<h4>Контент</h4>
+<p>Тексты, посты, переводы</p>
+<div class="price">от 500 ₽</div>
+</div>
+
+<div class="service-card">
+<div class="icon">🎨</div>
+<h4>Дизайн</h4>
+<p>Лого, фото, инфографика</p>
+<div class="price">от 200 ₽</div>
+</div>
+
+<div class="service-card">
+<div class="icon">📊</div>
+<h4>SEO + аналитика</h4>
+<p>Продвижение, отчёты</p>
+<div class="price">от 10 000 ₽</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="cta-section">
+<div class="container">
+<h2>Готовы автоматизировать бизнес?</h2>
+<p>Оставьте заявку — я свяжусь с вами в течение часа и предложу решение под вашу задачу</p>
+<a href="https://t.me/nialtg" class="btn">Написать в Telegram</a>
+</div>
+</div>
+
+<footer>
+<div class="container">
+© 2026 AI-решения. Telegram: @nialtg | Профи.ру | Яндекс.Про
+</div>
+</footer>
+
+</body>
+</html>
