@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI-решения — кейсы</title>
+<title>AI-решения — портфолио и кейсы</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
@@ -29,6 +29,8 @@ header p{color:#888;font-size:18px;max-width:600px}
 .case-card .result span{background:#0a0a1a;padding:8px 12px;border-radius:8px;font-size:13px;text-align:center}
 .case-card .result .num{color:#7c3aed;font-weight:700;display:block;font-size:18px}
 .case-card .result .label{color:#666;font-size:12px}
+.case-card .tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.case-card .tech span{background:rgba(59,130,246,.1);color:#60a5fa;font-size:11px;padding:3px 10px;border-radius:12px}
 .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
 .service-card{background:#111128;border:1px solid #1a1a2e;border-radius:12px;padding:24px;text-align:center}
 .service-card .icon{font-size:36px;margin-bottom:12px}
@@ -48,14 +50,14 @@ footer{background:#0a0a1a;padding:30px 0;text-align:center;color:#555;font-size:
 
 <header>
 <div class="container">
-<h1>AI-решения для бизнеса</h1>
-<p>Разработка чат-ботов, AI-ассистентов, сайтов и автоматизация бизнес-процессов под ключ</p>
+<h1>Внедрение ИИ под ключ</h1>
+<p>Чат-боты, AI-ассистенты, сайты, контент и автоматизация бизнес-процессов. Работаю с госсектором, бизнесом и юристами.</p>
 </div>
 </header>
 
 <div class="contact-bar">
 <div class="container">
-<a href="https://t.me/nialtg">📱 Telegram</a>
+<a href="https://t.me/nialtg">📱 Telegram @nialtg</a>
 <a href="https://profi.ru">📋 Профи.ру</a>
 <a href="https://yandex.pro">⚡ Яндекс.Про</a>
 </div>
@@ -63,72 +65,102 @@ footer{background:#0a0a1a;padding:30px 0;text-align:center;color:#555;font-size:
 
 <div class="section" id="cases">
 <div class="container">
-<h2>Кейсы</h2>
+<h2>Реализованные проекты</h2>
 <div class="case-grid">
 
 <div class="case-card">
-<span class="tag">Чат-бот</span>
-<h3>AI-ассистент для риелтора</h3>
-<p class="company">Частный риелтор, Казань</p>
-<p>Разработан Telegram-бот на AI для ответов на вопросы клиентов по объектам недвижимости, сбора заявок и записи на просмотры.</p>
+<span class="tag">Юриспруденция</span>
+<h3>Telegram-бот для адвокатского бюро «Кормильцев и Партнёры»</h3>
+<p class="company">Адвокатское бюро, Нижнекамск</p>
+<p>Разработан контент-бот для Telegram с ежедневной публикацией юридических постов в народном стиле. Автоматическая публикация, рубрикатор, обратная связь с подписчиками.</p>
 <div class="result">
-<span><span class="num">-40ч</span><span class="label">экономии/мес</span></span>
-<span><span class="num">24/7</span><span class="label">работа без выходных</span></span>
+<span><span class="num">7дн</span><span class="label">на запуск</span></span>
+<span><span class="num">ежедневно</span><span class="label">авто-публикация</span></span>
+</div>
+<div class="tech">
+<span>@kormilcevandcobot</span>
+<span>Telegram API</span>
+<span>AI-контент</span>
 </div>
 </div>
 
 <div class="case-card">
-<span class="tag">Автоматизация</span>
-<h3>Обработка входящих заявок</h3>
-<p class="company">Агентство недвижимости</p>
-<p>AI-система сортирует и распределяет заявки по риелторам, отвечает на частые вопросы, записывает на просмотры.</p>
+<span class="tag">Государственный</span>
+<h3>Проект «Без Булдырабыз» — внедрение ИИ в муниципальное управление</h3>
+<p class="company">Администрация Нижнекамского района, отдел цифровой трансформации</p>
+<p>Разработана программа внедрения искусственного интеллекта в работу администрации муниципального района. Портфолио с AI-кейсами передано руководителю по цифровой трансформации М.Н. Шаронову.</p>
 <div class="result">
-<span><span class="num">90%</span><span class="label">заявок обработано AI</span></span>
-<span><span class="num">5×</span><span class="label">скорость ответа</span></span>
+<span><span class="num">5+</span><span class="label">направлений автоматизации</span></span>
+<span><span class="num">утверждено</span><span class="label">на уровне мэрии</span></span>
+</div>
+<div class="tech">
+<span>AI-агенты</span>
+<span>Автоматизация</span>
+<span>Госсектор</span>
 </div>
 </div>
 
 <div class="case-card">
-<span class="tag">Сайт</span>
-<h3>Лендинг + AI-консультант</h3>
-<p class="company">Услуги, Казань</p>
-<p>Разработан сайт-визитка с встроенным AI-ассистентом, который отвечает на вопросы посетителей и собирает заявки.</p>
+<span class="tag">B2B Sales</span>
+<h3>ПромтБот — AI-система для холодных продаж</h3>
+<p class="company">Собственная разработка</p>
+<p>Трёхфазный протокол APR (Analyze → Prompting → Reasoning & Copy) для автоматической генерации персонализированных B2B-предложений по внедрению ИИ. От названия компании до готового оффера за 5 минут.</p>
 <div class="result">
-<span><span class="num">+35%</span><span class="label">конверсия</span></span>
-<span><span class="num">1д</span><span class="label">на разработку</span></span>
+<span><span class="num">3 фазы</span><span class="label">APR-протокол</span></span>
+<span><span class="num">5 мин</span><span class="label">на оффер</span></span>
+</div>
+<div class="tech">
+<span>Perplexity</span>
+<span>GPT/Mistral</span>
+<span>OSINT</span>
 </div>
 </div>
 
 <div class="case-card">
-<span class="tag">AI-агент</span>
-<h3>Генерация контента</h3>
-<p class="company">Рекламное агентство</p>
-<p>Автоматизирована генерация постов, описаний товаров и рекламных текстов через AI под ключ.</p>
+<span class="tag">Недвижимость</span>
+<h3>Система управления арендой недвижимости</h3>
+<p class="company">Собственная система, Казань</p>
+<p>Полная система учёта объектов и клиентов по аренде квартир (Казань, Зеленодольск). Воронка: Акт → Заселил → Снял. Интеграция с Avito, Telegram, телефонным обзвоном. Более 25 проведённых сделок.</p>
 <div class="result">
-<span><span class="num">100+</span><span class="label">постов/мес</span></span>
+<span><span class="num">25+</span><span class="label">сделок</span></span>
+<span><span class="num">3 города</span><span class="label">география</span></span>
+</div>
+<div class="tech">
+<span>Obsidian</span>
+<span>Telegram</span>
+<span>Avito API</span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Нутрициология</span>
+<h3>Платформа здорового питания с AI-нутрициологом</h3>
+<p class="company">Сеть ресторанов-партнёров, Казань</p>
+<p>Трёхсторонняя платформа: нутрициолог → рестораны-партнёры (Флант, Мануфактура, Дюран, Татар Тюбатай, Гарден Кафе) → доставка. Автоматизация меню, БЖУ, техкарт и логистики.</p>
+<div class="result">
+<span><span class="num">5</span><span class="label">ресторанов-партнёров</span></span>
+<span><span class="num">AI</span><span class="label">нутрициолог</span></span>
+</div>
+<div class="tech">
+<span>AI-меню</span>
+<span>Логистика</span>
+<span>Техкарты</span>
+</div>
+</div>
+
+<div class="case-card">
+<span class="tag">Маркетинг</span>
+<h3>AI-генерация юридического контента</h3>
+<p class="company">Адвокатское бюро «Кормильцев и Партнёры»</p>
+<p>Автоматизирован выпуск ежедневных постов юридической тематики в Telegram. AI анализирует актуальные темы, генерирует текст в народном стиле, планирует публикации на неделю.</p>
+<div class="result">
+<span><span class="num">30+</span><span class="label">постов/месяц</span></span>
 <span><span class="num">-80%</span><span class="label">время на контент</span></span>
 </div>
-</div>
-
-<div class="case-card">
-<span class="tag">Чат-бот</span>
-<h3>Бот записи для салона красоты</h3>
-<p class="company">Салон красоты</p>
-<p>Telegram-бот с записью, расписанием мастеров, напоминаниями и отменой записи. Клиенты записываются без звонков.</p>
-<div class="result">
-<span><span class="num">-20</span><span class="label">звонков/день</span></span>
-<span><span class="num">-50%</span><span class="label">неявок (напоминания)</span></span>
-</div>
-</div>
-
-<div class="case-card">
-<span class="tag">Данные</span>
-<h3>Парсинг и анализ конкурентов</h3>
-<p class="company">Интернет-магазин</p>
-<p>Сбор и анализ цен конкурентов, автоматический отчёт с рекомендациями по ценообразованию.</p>
-<div class="result">
-<span><span class="num">500+</span><span class="label">позиций/день</span></span>
-<span><span class="num">-10ч</span><span class="label">ручного труда/нед</span></span>
+<div class="tech">
+<span>AI-контент</span>
+<span>Telegram</span>
+<span>Автоматизация</span>
 </div>
 </div>
 
@@ -189,15 +221,15 @@ footer{background:#0a0a1a;padding:30px 0;text-align:center;color:#555;font-size:
 
 <div class="cta-section">
 <div class="container">
-<h2>Готовы автоматизировать бизнес?</h2>
-<p>Оставьте заявку — я свяжусь с вами в течение часа и предложу решение под вашу задачу</p>
+<h2>Нужна автоматизация?</h2>
+<p>Напишите в Telegram — я свяжусь с вами и предложу решение под вашу задачу</p>
 <a href="https://t.me/nialtg" class="btn">Написать в Telegram</a>
 </div>
 </div>
 
 <footer>
 <div class="container">
-© 2026 AI-решения. Telegram: @nialtg | Профи.ру | Яндекс.Про
+© 2026 AI-решения | Telegram: @nialtg | GitHub: justnial/ai-cases
 </div>
 </footer>
 
